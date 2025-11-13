@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 import Product from '../Components/Product';
 import { FaPlus } from "react-icons/fa6";
 import { FaMinus } from "react-icons/fa";
-import cross from '../assets/image/cross.jpg'
 
 const Products = () => {
     const [products, setProducts] = useState([]);
@@ -41,10 +40,10 @@ const Products = () => {
         const updated = cart.map(item => {
             if (item.id === id) {
                 const newQuantity = item.quantity + 1;
-                return { 
-                    ...item, 
-                    quantity: newQuantity, 
-                    currentPrice: item.price * newQuantity 
+                return {
+                    ...item,
+                    quantity: newQuantity,
+                    currentPrice: item.price * newQuantity
                 };
             }
             return item;
@@ -56,10 +55,10 @@ const Products = () => {
         const updated = cart.map(item => {
             if (item.id === id && item.quantity > 1) {
                 const newQuantity = item.quantity - 1;
-                return { 
-                    ...item, 
-                    quantity: newQuantity, 
-                    currentPrice: item.price * newQuantity 
+                return {
+                    ...item,
+                    quantity: newQuantity,
+                    currentPrice: item.price * newQuantity
                 };
             }
             return item;
@@ -103,6 +102,7 @@ const Products = () => {
                                 key={product.id}
                                 product={product}
                                 handleSelect={handleSelect}
+                                cart={cart}   
                             />
                         ))}
                     </div>
@@ -116,28 +116,29 @@ const Products = () => {
                     ) : (
                         <>
                             {cart.map(item => (
-                                <div
-                                    key={item.id}
-                                    className='bg-white border rounded-xl p-5 mt-5 flex gap-5 items-center justify-between'
-                                >
-                                    <div>
-                                        <h1 className='text-xl font-bold'>{item.name}</h1>
-                                        <p className='text-lg font-bold'>${item.currentPrice.toFixed(2)}</p>
+                                <div key={item.id}
+                                    className='bg-white border rounded-xl p-5 mt-5 '>
+                                    <h1 className='text-base font-bold'>{item.name}</h1>
+                                    <div
+                                        className='flex gap-5 items-center justify-between'
+                                    >
+                                        <div>
+                                            <p className='text-lg font-bold'>${item.currentPrice.toFixed(2)}</p>
+                                        </div>
+                                        <div className='flex gap-3 items-center'>
+                                            <FaMinus className='cursor-pointer' onClick={() => handleMinus(item.id)} />
+                                            <p>{item.quantity}</p>
+                                            <FaPlus className='cursor-pointer' onClick={() => handlePlus(item.id)} />
+                                        </div>
                                     </div>
-                                    <div className='flex gap-3 items-center'>
-                                        <FaPlus className='cursor-pointer' onClick={() => handlePlus(item.id)} />
-                                        <p>{item.quantity}</p>
-                                        <FaMinus className='cursor-pointer' onClick={() => handleMinus(item.id)} />
-                                        <img 
-                                            onClick={() => handleDelete(item.id)}
-                                            className='w-4 h-4 cursor-pointer' 
-                                            src={cross} 
-                                            alt="delete" 
-                                        />
-                                    </div>
+                                    <button
+                                        onClick={() => handleDelete(item.id)}
+                                        className='btn w-full mt-3 rounded-4xl bg-red-500 text-white text-lg font-bold'>
+                                        Remove
+                                    </button>
                                 </div>
                             ))}
-                            <h2 className='text-xl font-semibold text-center mt-3'>
+                            <h2 className='text-xl font-bold text-center mt-3'>
                                 Total: ${totalPrice.toFixed(2)}
                             </h2>
                         </>
