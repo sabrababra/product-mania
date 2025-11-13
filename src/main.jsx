@@ -15,7 +15,7 @@ const router = createBrowserRouter([
     Component:Root,
     children:[
       {
-        path:'/products',
+        path:'/',
         Component:Products
       },
       {

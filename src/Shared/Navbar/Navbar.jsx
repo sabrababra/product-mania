@@ -12,7 +12,7 @@ const Navbar = () => {
     }
     const link=<>
     <NavLink to='/home' className={getLinkClass('/home')}>Home</NavLink>
-    <NavLink to='/products' className={getLinkClass('/products')}>Products</NavLink>
+    <NavLink to='/' className={getLinkClass('/')}>Products</NavLink>
     <NavLink to='/about-us' className={getLinkClass('/about-us')} >About Us</NavLink>
 
     </>
