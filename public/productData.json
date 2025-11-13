@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Think and Grow Rich",
+    "category": "Books",
+    "price": 12.99,
+    "rating": 4.6,
+    "image": "https://i.ibb.co.com/Mkc7jRts/image.png",
+    "inStock": false,
+    "description": "A timeless guide to achieving success through mindset and persistence."
+  },
+  {
+    "id": 2,
+    "name": "Men's Formal Shirt",
+    "category": "Clothing",
+    "price": 25.0,
+    "rating": 4.4,
+    "image": "https://i.ibb.co.com/jkYtmCst/image.png",
+    "inStock": true,
+    "description": "Slim-fit formal shirt made from premium fabric for office wear."
+  },
+  {
+    "id": 3,
+    "name": "USB-C Fast Charger",
+    "category": "Electronics",
+    "price": 24.99,
+    "rating": 4.4,
+    "image": "https://i.ibb.co.com/27C8xpZs/image.png",
+    "inStock": true,
+    "description": "Fast-charging USB-C adapter compatible with most smartphones."
+  },
+  {
+    "id": 4,
+    "name": "Men's Cotton T-Shirt",
+    "category": "Clothing",
+    "price": 12.5,
+    "rating": 4.3,
+    "image": "https://i.ibb.co.com/Fq3DHDp9/image.png",
+    "inStock": true,
+    "description": "Soft and breathable cotton t-shirt available in multiple colors."
+  },
+  {
+    "id": 5,
+    "name": "The Psychology of Money",
+    "category": "Books",
+    "price": 15.99,
+    "rating": 4.8,
+    "image": "https://i.ibb.co.com/bRFyCVNc/image.png",
+    "inStock": true,
+    "description": "A fascinating book about financial behavior and wealth management."
+  },
+  {
+    "id": 6,
+    "name": "Unisex Hoodie",
+    "category": "Clothing",
+    "price": 28.99,
+    "rating": 4.5,
+    "image": "https://i.ibb.co.com/q3JxPjBP/image.png",
+    "inStock": true,
+    "description": "Comfortable fleece hoodie suitable for all seasons."
+  },
+  {
+    "id": 7,
+    "name": "Wireless Gaming Mouse",
+    "category": "Electronics",
+    "price": 39.5,
+    "rating": 4.6,
+    "image": "https://i.ibb.co.com/HL8GRXRB/image.png",
+    "inStock": false,
+    "description": "Ergonomic gaming mouse with RGB lighting and adjustable DPI."
+  },
+  {
+    "id": 8,
+    "name": "Rich Dad Poor Dad",
+    "category": "Books",
+    "price": 14.5,
+    "rating": 4.8,
+    "image": "https://i.ibb.co.com/xqRWmHbX/image.png",
+    "inStock": true,
+    "description": "Robert Kiyosaki’s bestseller that changes how you think about money."
+  },
+  {
+    "id": 9,
+    "name": "Smartwatch Pro X",
+    "category": "Electronics",
+    "price": 129.99,
+    "rating": 4.7,
+    "image": "https://i.ibb.co.com/wNgLvDZ6/image.png",
+    "inStock": true,
+    "description": "Track your fitness, heart rate, and sleep with this stylish smartwatch."
+  },
+  {
+    "id": 10,
+    "name": "Deep Work",
+    "category": "Books",
+    "price": 16.75,
+    "rating": 4.7,
+    "image": "https://i.ibb.co.com/jvc64wDN/image.png",
+    "inStock": true,
+    "description": "A guide to focused success in a distracted world by Cal Newport."
+  },
+  {
+    "id": 11,
+    "name": "Wireless Bluetooth Headphones",
+    "category": "Electronics",
+    "price": 59.99,
+    "rating": 4.5,
+    "image": "https://i.ibb.co.com/PGQ8xcDh/image.png",
+    "inStock": true,
+    "description": "High-quality wireless headphones with noise cancellation and 20-hour battery life."
+  },
+  {
+    "id": 12,
+    "name": "Women's Denim Jacket",
+    "category": "Clothing",
+    "price": 39.99,
+    "rating": 4.6,
+    "image": "https://i.ibb.co.com/Q3Tz6wGC/image.png",
+    "inStock": true,
+    "description": "Classic denim jacket perfect for everyday wear."
+  },
+  {
+    "id": 13,
+    "name": "4K Ultra HD Smart TV",
+    "category": "Electronics",
+    "price": 499.99,
+    "rating": 4.8,
+    "image": "https://i.ibb.co.com/Df83SQrh/image.png",
+    "inStock": true,
+    "description": "55-inch Ultra HD Smart TV with streaming apps and vivid picture quality."
+  },
+  {
+    "id": 14,
+    "name": "Women's Summer Dress",
+    "category": "Clothing",
+    "price": 32.99,
+    "rating": 4.7,
+    "image": "https://i.ibb.co.com/4RQ0r7hd/image.png",
+    "inStock": false,
+    "description": "Lightweight and elegant dress perfect for summer outings."
+  },
+  {
+    "id": 15,
+    "name": "Atomic Habits",
+    "category": "Books",
+    "price": 18.5,
+    "rating": 4.9,
+    "image": "https://i.ibb.co.com/9m4bGjJ5/image.png",
+    "inStock": true,
+    "description": "Learn how small habits can lead to remarkable results."
+  }
+]
